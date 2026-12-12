@@ -1,0 +1,48 @@
+{
+  "searches": [
+    {
+      "id": 1,
+      "term": "リズリサ スカパン",
+      "group": "lizlisa",
+      "channel_id": 100000000000000001,
+      "filter": {
+        "type": "no_filter",
+        "description": "No filtering - all products qualify"
+      },
+      "brand_id": 1292,
+      "enabled": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "term": "リズリサ キュロット",
+      "group": "lizlisa",
+      "channel_id": 100000000000000002,
+      "filter": {
+        "type": "brown_color",
+        "description": "Brown color filtering"
+      },
+      "brand_id": 1292,
+      "enabled": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "term": "リズリサ ホワイト スカパン",
+      "group": "lizlisa_nofilter",
+      "channel_id": 100000000000000003,
+      "filter": {
+        "type": "no_filter",
+        "description": "No filtering - all products qualify"
+      },
+      "brand_id": 1292,
+      "enabled": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "channels": {},
+  "last_updated": "2026-01-01T00:00:00Z"
+}

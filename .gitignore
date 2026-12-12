@@ -1,0 +1,8 @@
+# Runtime data & secrets (never commit)
+mercari_config.json
+*.env
+.env
+__pycache__/
+*.pyc
+/data/
+*.log

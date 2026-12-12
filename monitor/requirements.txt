@@ -1,0 +1,7 @@
+curl-cffi>=0.7.0
+cryptography>=41.0.0
+requests
+deep-translator
+discord.py>=2.0
+aiofiles
+aiohttp
